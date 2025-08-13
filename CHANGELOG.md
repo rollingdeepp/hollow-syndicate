@@ -7,3 +7,4 @@
 - 2025-08-12: update README with setup instructions
 - 2025-08-12: add batch mint support
 - 2025-08-13: bump dependency versions
+- 2025-08-13: add .env.example
