@@ -6,3 +6,4 @@
 - 2025-08-12: configure hardhat network
 - 2025-08-12: update README with setup instructions
 - 2025-08-12: add batch mint support
+- 2025-08-13: bump dependency versions
