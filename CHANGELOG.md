@@ -10,3 +10,4 @@
 - 2025-08-13: add .env.example
 - 2025-08-15: optimize tokenURI loop
 - 2025-08-26: document deployment steps
+- 2025-08-26: update contract compiler
