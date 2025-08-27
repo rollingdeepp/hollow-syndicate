@@ -11,3 +11,4 @@
 - 2025-08-15: optimize tokenURI loop
 - 2025-08-26: document deployment steps
 - 2025-08-26: update contract compiler
+- 2025-08-27: add metadata generation script
