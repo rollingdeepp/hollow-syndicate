@@ -13,3 +13,4 @@
 - 2025-08-26: update contract compiler
 - 2025-08-27: add metadata generation script
 - 2025-09-01: add security notes
+- 2025-09-02: add opensea metadata fields
