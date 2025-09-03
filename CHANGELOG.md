@@ -17,3 +17,4 @@
 - 2025-09-02: add security notes
 - 2025-09-03: add events for tracking
 - 2025-09-03: add CI workflow
+- 2025-09-03: add CI workflow
