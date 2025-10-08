@@ -20,3 +20,4 @@
 - 2025-09-03: add CI workflow
 - 2025-09-04: add whitelist merkle verification
 - 2025-09-06: style landing page
+- 2025-10-08: add frontend skeleton
