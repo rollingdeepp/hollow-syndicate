@@ -22,3 +22,4 @@
 - 2025-09-06: style landing page
 - 2025-10-08: add frontend skeleton
 - 2025-10-08: add tests for the allowlist
+- 2025-10-09: add security notes
