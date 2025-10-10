@@ -24,3 +24,4 @@
 - 2025-10-08: add tests for the allowlist
 - 2025-10-09: add security notes
 - 2025-10-09: update contract compiler
+- 2025-10-10: wire up wallet connect
