@@ -28,3 +28,4 @@
 - 2025-10-10: fix mint logic edge case
 - 2025-10-11: add initial project scaffold
 - 2025-10-11: reduce contract size
+- 2025-10-11: update contract compiler
