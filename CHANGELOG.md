@@ -26,3 +26,4 @@
 - 2025-10-09: update contract compiler
 - 2025-10-10: wire up wallet connect
 - 2025-10-10: fix mint logic edge case
+- 2025-10-11: add initial project scaffold
