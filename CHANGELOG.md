@@ -30,3 +30,4 @@
 - 2025-10-11: reduce contract size
 - 2025-10-11: update contract compiler
 - 2025-10-14: refactor contract for gas efficiency
+- 2025-10-16: add initial project scaffold
