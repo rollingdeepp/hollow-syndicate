@@ -32,3 +32,4 @@
 - 2025-10-14: refactor contract for gas efficiency
 - 2025-10-16: add initial project scaffold
 - 2025-10-17: update README with setup instructions
+- 2025-10-17: improve error handling in deploy script
