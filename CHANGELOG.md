@@ -33,3 +33,4 @@
 - 2025-10-16: add initial project scaffold
 - 2025-10-17: update README with setup instructions
 - 2025-10-17: improve error handling in deploy script
+- 2025-10-18: style landing page
