@@ -35,3 +35,4 @@
 - 2025-10-17: improve error handling in deploy script
 - 2025-10-18: style landing page
 - 2025-10-21: fix mint logic edge case
+- 2025-10-21: add batch mint support
