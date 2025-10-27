@@ -37,3 +37,4 @@
 - 2025-10-21: fix mint logic edge case
 - 2025-10-21: add batch mint support
 - 2025-10-25: update license headers
+- 2025-10-27: bump dependency versions
