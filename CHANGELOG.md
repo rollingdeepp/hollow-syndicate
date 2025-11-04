@@ -39,3 +39,4 @@
 - 2025-10-25: update license headers
 - 2025-10-27: bump dependency versions
 - 2025-11-04: add events for tracking
+- 2025-11-04: add opensea metadata fields
