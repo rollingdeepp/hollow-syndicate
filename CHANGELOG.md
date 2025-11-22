@@ -43,3 +43,4 @@
 - 2025-11-09: optimize tokenURI loop
 - 2025-11-09: document deployment steps
 - 2025-11-19: fix nonce handling in mint
+- 2025-11-22: add events for tracking
