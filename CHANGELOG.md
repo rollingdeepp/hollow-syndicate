@@ -47,3 +47,4 @@
 - 2025-12-02: clean up unused imports
 - 2025-12-02: add .env.example
 - 2025-12-02: reduce contract size
+- 2025-12-04: bump dependency versions
