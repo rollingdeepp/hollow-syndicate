@@ -51,3 +51,4 @@
 - 2025-12-04: add initial project scaffold
 - 2025-12-04: update contract compiler
 - 2025-12-05: fix mint logic edge case
+- 2025-12-05: add .env.example
