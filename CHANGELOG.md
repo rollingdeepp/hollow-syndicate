@@ -52,3 +52,4 @@
 - 2025-12-04: update contract compiler
 - 2025-12-05: fix mint logic edge case
 - 2025-12-05: add .env.example
+- 2025-12-07: fix royalty calculation
