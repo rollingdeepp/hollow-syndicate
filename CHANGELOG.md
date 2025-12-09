@@ -53,3 +53,4 @@
 - 2025-12-05: fix mint logic edge case
 - 2025-12-05: add .env.example
 - 2025-12-07: fix royalty calculation
+- 2025-12-09: refactor contract for gas efficiency
