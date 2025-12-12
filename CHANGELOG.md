@@ -56,3 +56,4 @@
 - 2025-12-09: refactor contract for gas efficiency
 - 2025-12-10: add events for tracking
 - 2025-12-12: optimize tokenURI loop
+- 2025-12-12: update contract compiler
