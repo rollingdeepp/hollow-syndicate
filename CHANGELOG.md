@@ -58,3 +58,4 @@
 - 2025-12-12: optimize tokenURI loop
 - 2025-12-12: update contract compiler
 - 2025-12-14: add initial project scaffold
+- 2026-01-09: add events for tracking
